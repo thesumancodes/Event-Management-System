@@ -30,6 +30,7 @@ values
 ('00000000-0000-4000-8000-000000000004','Little Art, Big Feelings','Arts & Culture','2026-12-23','16:00','Museum of Art, Vasanth Nagar','An easy-going afternoon of colour, collage and making things just because.',32,0,'art','','Open Studio'),
 ('00000000-0000-4000-8000-000000000005','Sunday Slow Flow','Wellness','2026-12-27','08:30','Lalbagh Botanical Garden','A gentle outdoor yoga practice for every body. Mats, tea and sunshine included.',35,0,'wellness','','Good Morning Club'),
 ('00000000-0000-4000-8000-000000000006','Stories Around The Table','Community','2026-12-28','18:30','The Courtyard, Jayanagar','Bring a story, meet a stranger, leave with a few new favourites.',24,0,'community','','Gather Round')
-on conflict (id) do nothing;
+on conflict (id) do update set attendees = excluded.attendees;
+
 
 
