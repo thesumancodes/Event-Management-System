@@ -6,3 +6,5 @@
 
 .auth-button{white-space:nowrap;padding:9px 14px;font-size:13px}.auth-button.signed-in{background:#d7f06b;border-color:#d7f06b;color:#252620}.privacy-note{font-size:12px;line-height:1.5;color:#77786f;margin:12px 0 18px}
 
+.db-status{font-size:11px;color:#79947d;white-space:nowrap}.db-status.offline{color:#a36d4c}.db-status.error{color:#b64d42}@media(max-width:760px){.db-status{display:none}}
+
